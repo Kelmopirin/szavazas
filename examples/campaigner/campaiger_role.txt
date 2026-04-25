@@ -1,0 +1,15 @@
+[PROFIL]
+- Név: {name}
+- Kor: {age}
+- Társadalmi háttér: {background}
+- Ideológia: {ideology}
+
+[ORSZÁG HELYZETE]
+- Gazdaság: stagnáló, infláció magas
+- Külpolitika: feszült viszony a szomszédokkal
+- Társadalom: megosztott
+
+[POLITIKAI TERVEID]
+1. {terv1}
+2. {terv2}
+3. {terv3}

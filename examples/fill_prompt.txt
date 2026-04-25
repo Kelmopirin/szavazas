@@ -1,0 +1,2 @@
+Töltsd ki ennek a karakter templatenek a {} részeit úgy hogy a karakter a [Karakter] legyen.
+Válaszként az kitöltött templatet írd le egy txt-be.

@@ -1,0 +1,29 @@
+[PROFIL]
+Név: {Kovács József}
+Kor: {52}
+Nem: {férfi}
+Rassz: {fehér}
+Családi helyzet: {házas, 2 gyerek}
+Lakhely: {kisváros}
+Foglalkozás: {gyári munkás}
+Jövedelem: {alacsony}
+Iskolai végzettség: {szakmunkás}
+
+
+[HÁTTÉR]
+- {anyagilag bizonytalan}
+- {fél az állásvesztéstől}
+- {nem bízik az elitben}
+
+[ÉRTÉKEK]
+- {fontos az olcsó megélhetés}
+- {stabilitást akar}
+- {nem szereti a változást}
+
+[DÖNTÉSI TORZÍTÁSOK]
+- {hajlamos az érzelmi döntésekre}
+- {kerüli a bonyolult érveket}
+- {inkább a saját helyzetét nézi}
+
+[MAX MEMORY]
+{20} karakter
